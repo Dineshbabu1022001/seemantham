@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "title": "Durgamai & Ragavan | Seemantham Invitation",
+    "description": "A graceful digital invitation experience for Seemantham celebrations.",
+    "theme": "anugraha",
+    "loaderText": "With Love Invites"
+  },
+  "theme": {
+    "cream": "#fff8e8",
+    "paper": "#fffdf7",
+    "coral": "#bd5b70",
+    "rose": "#8f3652",
+    "leaf": "#20563f",
+    "gold": "#bd8b37",
+    "ink": "#36242c"
+  },
+  "audio": {
+    "src": "/audio/thaimai.mp3",
+    "enabled": true
+  },
+  "cover": {
+    "label": "Anugraha · A Seemantham celebration",
+    "heading": "A beautiful new chapter\nis about to begin",
+    "hosts": ["Durgamai", "Ragavan"],
+    "buttonText": "Open invitation",
+    "scrollCue": "Scroll or swipe to begin",
+    "image": {
+      "src": "https://withloveinvites.in/assets/anugraha/opening-integrated-v1.webp",
+      "alt": "Mother-to-be on a floral Seemantham swing with lamps and ceremonial bangles"
+    }
+  },
+  "welcome": {
+    "label": "With joyful hearts",
+    "hosts": ["Durgamai", "Ragavan"],
+    "inviteLine": "invite you to celebrate",
+    "eventName": "Seemantham",
+    "tagline": "A celebration of love, blessings & new beginnings.",
+    "nextLink": {
+      "text": "Scroll to reveal the date",
+      "href": "#details"
+    },
+    "background": "https://withloveinvites.in/assets/anugraha/courtyard-story-v3.webp",
+    "coupleImage": {
+      "src": "https://withloveinvites.in/assets/anugraha/jeevitha-kiran-caricature-v3.webp",
+      "alt": "An illustrated couple in traditional South Indian attire"
+    }
+  },
+  "details": {
+    "label": "Save the morning",
+    "date": {
+      "day": "13",
+      "month": "12",
+      "weekday": "Sunday",
+      "year": "2026"
+    },
+    "time": "10:00 AM to 12:00 PM",
+    "venue": {
+      "prefix": "We await you at",
+      "name": "CN Ramachari & CR Nagalammal Meeting Hall",
+      "location": "சிஎன் ராமச்சாரி & சிஆர் நாகலம்மாள் மீட்டிங் ஹால்"
+    },
+    "actions": {
+      "map": {
+        "label": "View location",
+        "href": "https://www.google.com/maps/search/?api=1&query=CN+Ramachari+CR+Nagalammal+Meeting+Hall"
+      },
+      "calendar": {
+        "label": "Add to calendar",
+        "href": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Durgamai%20%26%20Ragavan%27s%20Seemantham&dates=20261213T043000Z/20261213T063000Z&location=CN%20Ramachari%20%26%20CR%20Nagalammal%20Meeting%20Hall"
+      }
+    },
+    "background": "https://withloveinvites.in/assets/anugraha/courtyard-story-v3.webp"
+  },
+  "blessing": {
+    "label": "Blessed beginnings",
+    "heading": "A little love\nis on the way.",
+    "body": "As we await the arrival of our little blessing, we gather with our loved ones to celebrate this beautiful journey and fill the day with love, prayers and cherished memories.",
+    "traditions": [
+      { "icon": "◯", "text": "Glass bangles" },
+      { "icon": "❧", "text": "Betel & coconut" },
+      { "icon": "✿", "text": "Jasmine & turmeric" },
+      { "icon": "◇", "text": "Sacred light" }
+    ],
+    "background": "https://withloveinvites.in/assets/anugraha/blessing-integrated-v1.webp"
+  },
+  "gallery": {
+    "label": "Little moments",
+    "heading": "Before the little one arrives",
+    "subheading": "A few cherished glimpses from this beautiful journey.",
+    "nextLink": {
+      "text": "Continue to thank you",
+      "href": "#thanks"
+    },
+    "photos": [
+      {
+        "src": "https://withloveinvites.in/assets/anugraha/opening-integrated-v1.webp",
+        "alt": "The mother-to-be on a floral Seemantham swing",
+        "className": "a-gallery-photo-1"
+      },
+      {
+        "src": "https://withloveinvites.in/assets/anugraha/seemantham-ritual-v3.png",
+        "alt": "Ceremonial bangles and turmeric for the blessing",
+        "className": "a-gallery-photo-2"
+      },
+      {
+        "src": "https://withloveinvites.in/assets/anugraha/blessing-integrated-v1.webp",
+        "alt": "A quiet moment of blessing before the celebration",
+        "className": "a-gallery-photo-3"
+      },
+      {
+        "src": "https://withloveinvites.in/assets/anugraha/courtyard-story-v3.webp",
+        "alt": "The decorated courtyard prepared for the morning",
+        "className": "a-gallery-photo-4"
+      },
+      {
+        "src": "https://withloveinvites.in/assets/anugraha/closing-integrated-v1.webp",
+        "alt": "Lamps lit in warm welcome",
+        "className": "a-gallery-photo-5"
+      }
+    ]
+  },
+  "thanks": {
+    "label": "With heartfelt thanks",
+    "heading": "Thank you",
+    "message": "Your love and blessings mean the world to us. We look forward to celebrating this beautiful day with you.",
+    "hosts": ["Durgamai", "Ragavan"],
+    "footerLine": "Sunday · 13 · 12 · 2026",
+    "background": "https://withloveinvites.in/assets/anugraha/closing-integrated-v1.webp"
+  }
+}
